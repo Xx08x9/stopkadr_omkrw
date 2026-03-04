@@ -40,6 +40,9 @@ INSTALLED_APPS = [
     'rest_framework',
     'api',
     'corsheaders',
+    'rest_framework',
+    'api',
+
 ]
 
 MIDDLEWARE = [
